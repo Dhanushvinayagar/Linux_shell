@@ -1,0 +1,7 @@
+
+
+S.No Name Age Gender
+1 Joe 20 Male
+2 Pine 19 Female
+3 Loid 23 Male
+4 Jona 23 Female

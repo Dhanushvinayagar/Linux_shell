@@ -1,0 +1,7 @@
+S.No Name Age Gender Number Address
+1 John 20 Male 1234567890 New York
+2 Agnes 19 Female 1234567890 New York
+3 Jona 23 Female 1234567890 New York
+4 Jons 23 Female 1234567890 New York
+5 Mike 23 Male 1234567890 New York
+6 Mary 23 Female 1234567890 New York
